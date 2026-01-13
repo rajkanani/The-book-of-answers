@@ -1,0 +1,55 @@
+name: book_of_all_answers
+description: A Flutter app that provides randomized answers from a book of wisdom
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Date Formatting
+  intl: ^0.20.2
+  
+  # Share Functionality
+  share_plus: ^7.2.1
+  
+  # UI
+  cupertino_icons: ^1.0.6
+  
+  # Fonts
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/data/
+    - assets/images/
+
+# App Icon Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo_tiny.png"  # Using compressed version for better performance
+  min_sdk_android: 21
+  remove_alpha_ios: true
+  adaptive_icon_background: "#2A1F15"  # Dark aged paper color
+  adaptive_icon_foreground: "assets/images/app_logo_tiny.png"
+

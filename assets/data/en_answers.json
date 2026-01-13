@@ -1,0 +1,2599 @@
+{
+  "answers": [
+    {
+      "id": "en_001",
+      "text": "Trust the process. Every step you take is leading you closer to where you need to be.",
+      "category": "Life"
+    },
+    {
+      "id": "en_002",
+      "text": "Sometimes the best answer is to take a deep breath and let go of what you cannot control.",
+      "category": "Peace"
+    },
+    {
+      "id": "en_003",
+      "text": "Your intuition knows what to do. Listen to that quiet voice within you.",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_004",
+      "text": "The answer you seek is already within you. Sometimes you just need to quiet your mind to hear it.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_005",
+      "text": "When in doubt, choose kindness. It is always the right answer.",
+      "category": "Life"
+    },
+    {
+      "id": "en_006",
+      "text": "The path forward becomes clear when you stop looking back.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_007",
+      "text": "Sometimes the answer is not to find a solution, but to accept what is.",
+      "category": "Peace"
+    },
+    {
+      "id": "en_008",
+      "text": "Your greatest teacher is your last mistake. Learn from it and move forward.",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_009",
+      "text": "The answer lies in taking action, not in endless planning.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_010",
+      "text": "When you feel lost, remember that every journey begins with a single step.",
+      "category": "Life"
+    },
+    {
+      "id": "en_011",
+      "text": "The right answer will come when you stop forcing it. Let it find you.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_012",
+      "text": "Sometimes the answer is to rest, not to push harder.",
+      "category": "Peace"
+    },
+    {
+      "id": "en_013",
+      "text": "Your heart knows the way. Follow it even when your mind questions it.",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_014",
+      "text": "The answer to confusion is clarity. Seek it in silence and reflection.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_015",
+      "text": "When you don't know what to do, do what feels right in this moment.",
+      "category": "Decision"
+    },
+    {
+      "id": "en_016",
+      "text": "The answer you need will appear when you are ready to receive it.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_017",
+      "text": "Sometimes the best answer is to ask for help. You don't have to do everything alone.",
+      "category": "Life"
+    },
+    {
+      "id": "en_018",
+      "text": "The path of least resistance is not always the right path. Trust your inner compass.",
+      "category": "Decision"
+    },
+    {
+      "id": "en_019",
+      "text": "Your answer is in the present moment. Stop searching in the past or future.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_020",
+      "text": "When everything seems unclear, focus on what you can do right now.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_021",
+      "text": "The answer to fear is courage. Take one small step forward.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_022",
+      "text": "Sometimes the answer is to let things unfold naturally without interference.",
+      "category": "Peace"
+    },
+    {
+      "id": "en_023",
+      "text": "Your struggles are preparing you for something greater. Trust the journey.",
+      "category": "Life"
+    },
+    {
+      "id": "en_024",
+      "text": "The answer lies in balance. Not too much, not too little, but just right.",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_025",
+      "text": "When you feel stuck, remember that change is the only constant. This too shall pass.",
+      "category": "Life"
+    },
+    {
+      "id": "en_026",
+      "text": "The answer to your question is within the question itself. Look deeper.",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_027",
+      "text": "Sometimes the answer is to be patient. Good things take time to unfold.",
+      "category": "Peace"
+    },
+    {
+      "id": "en_028",
+      "text": "Your answer will come when you stop looking for it and start living fully.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_029",
+      "text": "The right decision is the one that aligns with your values and brings you peace.",
+      "category": "Decision"
+    },
+    {
+      "id": "en_030",
+      "text": "When in doubt, choose growth over comfort. That is where your answer lies.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_031",
+      "text": "The answer to confusion is simplicity. Strip away the unnecessary and focus on what matters.",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_032",
+      "text": "Sometimes the answer is to forgive, especially yourself.",
+      "category": "Peace"
+    },
+    {
+      "id": "en_033",
+      "text": "Your path will reveal itself when you start walking. Don't wait for perfect clarity.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_034",
+      "text": "The answer lies in gratitude. Focus on what you have, not what you lack.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_035",
+      "text": "When you don't know what to do, do what serves the highest good.",
+      "category": "Decision"
+    },
+    {
+      "id": "en_036",
+      "text": "The answer you seek is often found in the silence between thoughts.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_037",
+      "text": "Sometimes the answer is to trust yourself. You know more than you think you do.",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_038",
+      "text": "The path forward is built one decision at a time. Start with the next one.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_039",
+      "text": "Your answer is in the present moment. Be fully here, fully now.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_040",
+      "text": "When everything seems uncertain, remember that uncertainty is where possibility lives.",
+      "category": "Life"
+    },
+    {
+      "id": "en_041",
+      "text": "The answer to worry is action. Do something, even if it's small.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_042",
+      "text": "Sometimes the answer is to accept what is and work with it, not against it.",
+      "category": "Peace"
+    },
+    {
+      "id": "en_043",
+      "text": "Your inner wisdom is always available. You just need to quiet the noise to hear it.",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_044",
+      "text": "The answer lies in connection. Reach out to others, share your burden.",
+      "category": "Life"
+    },
+    {
+      "id": "en_045",
+      "text": "When you feel lost, remember that being lost is sometimes the first step to being found.",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_046",
+      "text": "The right answer will feel right. Trust that feeling in your gut.",
+      "category": "Decision"
+    },
+    {
+      "id": "en_047",
+      "text": "Sometimes the answer is to let go of the need for an answer.",
+      "category": "Peace"
+    },
+    {
+      "id": "en_048",
+      "text": "Your answer is evolving. What seems right today may change tomorrow, and that's okay.",
+      "category": "Life"
+    },
+    {
+      "id": "en_049",
+      "text": "The answer to stagnation is movement. Take any step, in any direction.",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_050",
+      "text": "When you don't know what to do, do what brings you joy. Joy is always the right direction.",
+      "category": "Life"
+    },
+    {
+      "id": "en_051",
+      "text": "Yes, do it",
+      "category": "Decision"
+    },
+    {
+      "id": "en_052",
+      "text": "No, not now",
+      "category": "Decision"
+    },
+    {
+      "id": "en_053",
+      "text": "Wait a bit",
+      "category": "Decision"
+    },
+    {
+      "id": "en_054",
+      "text": "Try anyway",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_055",
+      "text": "Walk away",
+      "category": "Decision"
+    },
+    {
+      "id": "en_056",
+      "text": "Stay",
+      "category": "Decision"
+    },
+    {
+      "id": "en_057",
+      "text": "Flip again",
+      "category": "Decision"
+    },
+    {
+      "id": "en_058",
+      "text": "Trust yourself",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_059",
+      "text": "You're overthinking",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_060",
+      "text": "You're underthinking",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_061",
+      "text": "It feels wrong",
+      "category": "Decision"
+    },
+    {
+      "id": "en_062",
+      "text": "It feels right",
+      "category": "Decision"
+    },
+    {
+      "id": "en_063",
+      "text": "Fear is talking",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_064",
+      "text": "Hope is lying",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_065",
+      "text": "Both are true",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_066",
+      "text": "Choose the easier one",
+      "category": "Decision"
+    },
+    {
+      "id": "en_067",
+      "text": "Choose the harder one",
+      "category": "Decision"
+    },
+    {
+      "id": "en_068",
+      "text": "Sleep first",
+      "category": "Peace"
+    },
+    {
+      "id": "en_069",
+      "text": "Decide tomorrow",
+      "category": "Decision"
+    },
+    {
+      "id": "en_070",
+      "text": "Decide now",
+      "category": "Decision"
+    },
+    {
+      "id": "en_071",
+      "text": "You already know",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_072",
+      "text": "You really don't know",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_073",
+      "text": "Ask someone",
+      "category": "Life"
+    },
+    {
+      "id": "en_074",
+      "text": "Don't ask anyone",
+      "category": "Decision"
+    },
+    {
+      "id": "en_075",
+      "text": "Follow your fear",
+      "category": "Decision"
+    },
+    {
+      "id": "en_076",
+      "text": "Avoid your fear",
+      "category": "Decision"
+    },
+    {
+      "id": "en_077",
+      "text": "This will hurt",
+      "category": "Life"
+    },
+    {
+      "id": "en_078",
+      "text": "This will pass",
+      "category": "Peace"
+    },
+    {
+      "id": "en_079",
+      "text": "You'll regret waiting",
+      "category": "Decision"
+    },
+    {
+      "id": "en_080",
+      "text": "You'll regret acting",
+      "category": "Decision"
+    },
+    {
+      "id": "en_081",
+      "text": "Take the risk",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_082",
+      "text": "Play safe",
+      "category": "Decision"
+    },
+    {
+      "id": "en_083",
+      "text": "You're not ready",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_084",
+      "text": "You'll never be ready",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_085",
+      "text": "Stop planning",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_086",
+      "text": "Plan more",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_087",
+      "text": "Say yes",
+      "category": "Decision"
+    },
+    {
+      "id": "en_088",
+      "text": "Say no",
+      "category": "Decision"
+    },
+    {
+      "id": "en_089",
+      "text": "Say maybe",
+      "category": "Decision"
+    },
+    {
+      "id": "en_090",
+      "text": "Say nothing",
+      "category": "Decision"
+    },
+    {
+      "id": "en_091",
+      "text": "Walk forward",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_092",
+      "text": "Step back",
+      "category": "Decision"
+    },
+    {
+      "id": "en_093",
+      "text": "Stand still",
+      "category": "Decision"
+    },
+    {
+      "id": "en_094",
+      "text": "Change direction",
+      "category": "Decision"
+    },
+    {
+      "id": "en_095",
+      "text": "Trust the sign",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_096",
+      "text": "Ignore the sign",
+      "category": "Decision"
+    },
+    {
+      "id": "en_097",
+      "text": "Coin says yes",
+      "category": "Decision"
+    },
+    {
+      "id": "en_098",
+      "text": "Coin says no",
+      "category": "Decision"
+    },
+    {
+      "id": "en_099",
+      "text": "Head says no",
+      "category": "Decision"
+    },
+    {
+      "id": "en_100",
+      "text": "Heart says yes",
+      "category": "Decision"
+    },
+    {
+      "id": "en_101",
+      "text": "Heart is confused",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_102",
+      "text": "Head is tired",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_103",
+      "text": "Both are scared",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_104",
+      "text": "Choose peace",
+      "category": "Peace"
+    },
+    {
+      "id": "en_105",
+      "text": "Choose excitement",
+      "category": "Life"
+    },
+    {
+      "id": "en_106",
+      "text": "Choose comfort",
+      "category": "Life"
+    },
+    {
+      "id": "en_107",
+      "text": "Choose growth",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_108",
+      "text": "Choose rest",
+      "category": "Peace"
+    },
+    {
+      "id": "en_109",
+      "text": "Choose chaos",
+      "category": "Life"
+    },
+    {
+      "id": "en_110",
+      "text": "Choose order",
+      "category": "Life"
+    },
+    {
+      "id": "en_111",
+      "text": "This isn't forever",
+      "category": "Life"
+    },
+    {
+      "id": "en_112",
+      "text": "This matters",
+      "category": "Life"
+    },
+    {
+      "id": "en_113",
+      "text": "This doesn't matter",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_114",
+      "text": "You'll adapt",
+      "category": "Life"
+    },
+    {
+      "id": "en_115",
+      "text": "You'll struggle",
+      "category": "Life"
+    },
+    {
+      "id": "en_116",
+      "text": "You'll survive",
+      "category": "Life"
+    },
+    {
+      "id": "en_117",
+      "text": "You'll change",
+      "category": "Life"
+    },
+    {
+      "id": "en_118",
+      "text": "Stay curious",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_119",
+      "text": "Stay cautious",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_120",
+      "text": "Ignore expectations",
+      "category": "Life"
+    },
+    {
+      "id": "en_121",
+      "text": "Meet expectations",
+      "category": "Life"
+    },
+    {
+      "id": "en_122",
+      "text": "Break the rule",
+      "category": "Decision"
+    },
+    {
+      "id": "en_123",
+      "text": "Follow the rule",
+      "category": "Decision"
+    },
+    {
+      "id": "en_124",
+      "text": "Bend the rule",
+      "category": "Decision"
+    },
+    {
+      "id": "en_125",
+      "text": "Rules don't apply",
+      "category": "Decision"
+    },
+    {
+      "id": "en_126",
+      "text": "This feels familiar",
+      "category": "Life"
+    },
+    {
+      "id": "en_127",
+      "text": "This feels new",
+      "category": "Life"
+    },
+    {
+      "id": "en_128",
+      "text": "New is scary",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_129",
+      "text": "Familiar is limiting",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_130",
+      "text": "Comfort is expensive",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_131",
+      "text": "Risk is expensive",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_132",
+      "text": "Choose the story",
+      "category": "Life"
+    },
+    {
+      "id": "en_133",
+      "text": "Choose the ending",
+      "category": "Life"
+    },
+    {
+      "id": "en_134",
+      "text": "Start anyway",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_135",
+      "text": "Quit quietly",
+      "category": "Decision"
+    },
+    {
+      "id": "en_136",
+      "text": "Quit loudly",
+      "category": "Decision"
+    },
+    {
+      "id": "en_137",
+      "text": "Pause life",
+      "category": "Peace"
+    },
+    {
+      "id": "en_138",
+      "text": "Resume later",
+      "category": "Decision"
+    },
+    {
+      "id": "en_139",
+      "text": "You're allowed to stop",
+      "category": "Peace"
+    },
+    {
+      "id": "en_140",
+      "text": "You're allowed to continue",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_141",
+      "text": "This isn't your fault",
+      "category": "Peace"
+    },
+    {
+      "id": "en_142",
+      "text": "This is your responsibility",
+      "category": "Life"
+    },
+    {
+      "id": "en_143",
+      "text": "Forgive yourself",
+      "category": "Peace"
+    },
+    {
+      "id": "en_144",
+      "text": "Blame yourself less",
+      "category": "Peace"
+    },
+    {
+      "id": "en_145",
+      "text": "Be selfish",
+      "category": "Decision"
+    },
+    {
+      "id": "en_146",
+      "text": "Be generous",
+      "category": "Life"
+    },
+    {
+      "id": "en_147",
+      "text": "Protect yourself",
+      "category": "Life"
+    },
+    {
+      "id": "en_148",
+      "text": "Open yourself",
+      "category": "Life"
+    },
+    {
+      "id": "en_149",
+      "text": "Not everything is logical",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_150",
+      "text": "Logic won't save you",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_151",
+      "text": "Emotion won't save you",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_152",
+      "text": "Time will decide",
+      "category": "Life"
+    },
+    {
+      "id": "en_153",
+      "text": "You must decide",
+      "category": "Decision"
+    },
+    {
+      "id": "en_154",
+      "text": "Let it happen",
+      "category": "Peace"
+    },
+    {
+      "id": "en_155",
+      "text": "Make it happen",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_156",
+      "text": "Accept uncertainty",
+      "category": "Peace"
+    },
+    {
+      "id": "en_157",
+      "text": "Fight uncertainty",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_158",
+      "text": "Choose the unknown",
+      "category": "Decision"
+    },
+    {
+      "id": "en_159",
+      "text": "Choose the known",
+      "category": "Decision"
+    },
+    {
+      "id": "en_160",
+      "text": "Known is boring",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_161",
+      "text": "Unknown is risky",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_162",
+      "text": "Risk it",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_163",
+      "text": "Don't risk it",
+      "category": "Decision"
+    },
+    {
+      "id": "en_164",
+      "text": "You're avoiding something",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_165",
+      "text": "You're forcing something",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_166",
+      "text": "Let go",
+      "category": "Peace"
+    },
+    {
+      "id": "en_167",
+      "text": "Hold on",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_168",
+      "text": "This is fear-based",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_169",
+      "text": "This is desire-based",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_170",
+      "text": "Both will hurt",
+      "category": "Life"
+    },
+    {
+      "id": "en_171",
+      "text": "Both will help",
+      "category": "Life"
+    },
+    {
+      "id": "en_172",
+      "text": "No choice is perfect",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_173",
+      "text": "Any choice is fine",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_174",
+      "text": "Wrong choice teaches",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_175",
+      "text": "Right choice traps",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_176",
+      "text": "Trust momentum",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_177",
+      "text": "Stop momentum",
+      "category": "Decision"
+    },
+    {
+      "id": "en_178",
+      "text": "Follow the pull",
+      "category": "Decision"
+    },
+    {
+      "id": "en_179",
+      "text": "Ignore the pull",
+      "category": "Decision"
+    },
+    {
+      "id": "en_180",
+      "text": "You're tired",
+      "category": "Peace"
+    },
+    {
+      "id": "en_181",
+      "text": "Eat first",
+      "category": "Life"
+    },
+    {
+      "id": "en_182",
+      "text": "Drink water",
+      "category": "Life"
+    },
+    {
+      "id": "en_183",
+      "text": "Rest before deciding",
+      "category": "Peace"
+    },
+    {
+      "id": "en_184",
+      "text": "Decide while tired",
+      "category": "Decision"
+    },
+    {
+      "id": "en_185",
+      "text": "Tired truth matters",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_186",
+      "text": "Fresh truth lies",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_187",
+      "text": "Ask again later",
+      "category": "Decision"
+    },
+    {
+      "id": "en_188",
+      "text": "This is the answer",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_189",
+      "text": "You wanted permission",
+      "category": "Decision"
+    },
+    {
+      "id": "en_190",
+      "text": "Here it is",
+      "category": "Decision"
+    },
+    {
+      "id": "en_191",
+      "text": "You wanted denial",
+      "category": "Decision"
+    },
+    {
+      "id": "en_192",
+      "text": "Here it is",
+      "category": "Decision"
+    },
+    {
+      "id": "en_193",
+      "text": "Flip a coin",
+      "category": "Decision"
+    },
+    {
+      "id": "en_194",
+      "text": "Ignore the result",
+      "category": "Decision"
+    },
+    {
+      "id": "en_195",
+      "text": "Accept the result",
+      "category": "Decision"
+    },
+    {
+      "id": "en_196",
+      "text": "If disappointed, do opposite",
+      "category": "Decision"
+    },
+    {
+      "id": "en_197",
+      "text": "That reaction matters",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_198",
+      "text": "Fear means growth",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_199",
+      "text": "Fear means danger",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_200",
+      "text": "Trust context",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_201",
+      "text": "Context is unclear",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_202",
+      "text": "You're guessing",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_203",
+      "text": "Everyone is guessing",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_204",
+      "text": "Choose anyway",
+      "category": "Decision"
+    },
+    {
+      "id": "en_205",
+      "text": "Delay is also choice",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_206",
+      "text": "Inaction decides too",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_207",
+      "text": "There is no perfect timing",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_208",
+      "text": "Now is enough",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_209",
+      "text": "Now is wrong",
+      "category": "Decision"
+    },
+    {
+      "id": "en_210",
+      "text": "Later is safer",
+      "category": "Decision"
+    },
+    {
+      "id": "en_211",
+      "text": "Later never comes",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_212",
+      "text": "You'll figure it out",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_213",
+      "text": "You already are",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_214",
+      "text": "Stop seeking certainty",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_215",
+      "text": "Certainty is illusion",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_216",
+      "text": "Meaning comes later",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_217",
+      "text": "Meaning comes first",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_218",
+      "text": "Meaning doesn't exist",
+      "category": "Philosophy"
+    },
+    {
+      "id": "en_219",
+      "text": "Create meaning",
+      "category": "Life"
+    },
+    {
+      "id": "en_220",
+      "text": "Avoid meaning",
+      "category": "Decision"
+    },
+    {
+      "id": "en_221",
+      "text": "This will change you",
+      "category": "Life"
+    },
+    {
+      "id": "en_222",
+      "text": "You'll remain same",
+      "category": "Life"
+    },
+    {
+      "id": "en_223",
+      "text": "Either is okay",
+      "category": "Peace"
+    },
+    {
+      "id": "en_224",
+      "text": "You're allowed confusion",
+      "category": "Peace"
+    },
+    {
+      "id": "en_225",
+      "text": "Confusion is honest",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_226",
+      "text": "Clarity is temporary",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_227",
+      "text": "Accept the mess",
+      "category": "Peace"
+    },
+    {
+      "id": "en_228",
+      "text": "Clean the mess",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_229",
+      "text": "Walk into it",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_230",
+      "text": "Walk away from it",
+      "category": "Decision"
+    },
+    {
+      "id": "en_231",
+      "text": "You'll learn from pain",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_232",
+      "text": "You'll learn from joy",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_233",
+      "text": "Pain is likely",
+      "category": "Life"
+    },
+    {
+      "id": "en_234",
+      "text": "Joy is possible",
+      "category": "Life"
+    },
+    {
+      "id": "en_235",
+      "text": "Choose hope",
+      "category": "Life"
+    },
+    {
+      "id": "en_236",
+      "text": "Choose realism",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_237",
+      "text": "Hope hurts",
+      "category": "Life"
+    },
+    {
+      "id": "en_238",
+      "text": "Realism numbs",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_239",
+      "text": "Feel it fully",
+      "category": "Life"
+    },
+    {
+      "id": "en_240",
+      "text": "Numb it briefly",
+      "category": "Peace"
+    },
+    {
+      "id": "en_241",
+      "text": "Neither forever",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_242",
+      "text": "This is human",
+      "category": "Life"
+    },
+    {
+      "id": "en_243",
+      "text": "Humans don't know",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_244",
+      "text": "That's okay",
+      "category": "Peace"
+    },
+    {
+      "id": "en_245",
+      "text": "Pick one",
+      "category": "Decision"
+    },
+    {
+      "id": "en_246",
+      "text": "Let fate help",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_247",
+      "text": "Cosmos doesn't care",
+      "category": "Philosophy"
+    },
+    {
+      "id": "en_248",
+      "text": "Still choose",
+      "category": "Decision"
+    },
+    {
+      "id": "en_249",
+      "text": "Whatever you choose",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_250",
+      "text": "It will be yours",
+      "category": "Life"
+    },
+    {
+      "id": "en_251",
+      "text": "Do nothing",
+      "category": "Decision"
+    },
+    {
+      "id": "en_252",
+      "text": "Do something small",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_253",
+      "text": "Do something drastic",
+      "category": "Decision"
+    },
+    {
+      "id": "en_254",
+      "text": "You're stalling",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_255",
+      "text": "Stalling is fine",
+      "category": "Peace"
+    },
+    {
+      "id": "en_256",
+      "text": "This fear is real",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_257",
+      "text": "This fear is imagined",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_258",
+      "text": "Both again",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_259",
+      "text": "Ask fate",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_260",
+      "text": "Fate shrugged",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_261",
+      "text": "Pick left",
+      "category": "Decision"
+    },
+    {
+      "id": "en_262",
+      "text": "Pick right",
+      "category": "Decision"
+    },
+    {
+      "id": "en_263",
+      "text": "Straight ahead",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_264",
+      "text": "Turn back",
+      "category": "Decision"
+    },
+    {
+      "id": "en_265",
+      "text": "You missed the moment",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_266",
+      "text": "There will be another",
+      "category": "Life"
+    },
+    {
+      "id": "en_267",
+      "text": "This is that moment",
+      "category": "Decision"
+    },
+    {
+      "id": "en_268",
+      "text": "Don't dramatize",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_269",
+      "text": "Maybe dramatize",
+      "category": "Life"
+    },
+    {
+      "id": "en_270",
+      "text": "You care too much",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_271",
+      "text": "You don't care enough",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_272",
+      "text": "Care later",
+      "category": "Decision"
+    },
+    {
+      "id": "en_273",
+      "text": "Care now",
+      "category": "Decision"
+    },
+    {
+      "id": "en_274",
+      "text": "Protect your future self",
+      "category": "Life"
+    },
+    {
+      "id": "en_275",
+      "text": "Forgive your past self",
+      "category": "Peace"
+    },
+    {
+      "id": "en_276",
+      "text": "Past doesn't matter",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_277",
+      "text": "Past still matters",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_278",
+      "text": "You're afraid of loss",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_279",
+      "text": "You're afraid of change",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_280",
+      "text": "Loss already happened",
+      "category": "Life"
+    },
+    {
+      "id": "en_281",
+      "text": "Change already started",
+      "category": "Life"
+    },
+    {
+      "id": "en_282",
+      "text": "Say what you feel",
+      "category": "Decision"
+    },
+    {
+      "id": "en_283",
+      "text": "Don't say it",
+      "category": "Decision"
+    },
+    {
+      "id": "en_284",
+      "text": "Say part of it",
+      "category": "Decision"
+    },
+    {
+      "id": "en_285",
+      "text": "Silence is safer",
+      "category": "Decision"
+    },
+    {
+      "id": "en_286",
+      "text": "Silence is harmful",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_287",
+      "text": "You'll be misunderstood",
+      "category": "Life"
+    },
+    {
+      "id": "en_288",
+      "text": "Walk it off",
+      "category": "Peace"
+    },
+    {
+      "id": "en_289",
+      "text": "Sit with it",
+      "category": "Peace"
+    },
+    {
+      "id": "en_290",
+      "text": "Distract yourself",
+      "category": "Decision"
+    },
+    {
+      "id": "en_291",
+      "text": "Distraction is avoidance",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_292",
+      "text": "Avoidance is survival",
+      "category": "Life"
+    },
+    {
+      "id": "en_293",
+      "text": "Survival first",
+      "category": "Life"
+    },
+    {
+      "id": "en_294",
+      "text": "Meaning later",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_295",
+      "text": "Meaning won't come",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_296",
+      "text": "You want control",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_297",
+      "text": "Control is gone",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_298",
+      "text": "Accept randomness",
+      "category": "Peace"
+    },
+    {
+      "id": "en_299",
+      "text": "Resist randomness",
+      "category": "Decision"
+    },
+    {
+      "id": "en_300",
+      "text": "Let chaos choose",
+      "category": "Decision"
+    },
+    {
+      "id": "en_301",
+      "text": "Chaos chose wrong",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_302",
+      "text": "Wrong still works",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_303",
+      "text": "Right can fail",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_304",
+      "text": "Nothing is guaranteed",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_305",
+      "text": "Some things are obvious",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_306",
+      "text": "This isn't obvious",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_307",
+      "text": "Trust instinct",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_308",
+      "text": "Instinct is biased",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_309",
+      "text": "Bias is human",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_310",
+      "text": "Humans decide badly",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_311",
+      "text": "Decide anyway",
+      "category": "Decision"
+    },
+    {
+      "id": "en_312",
+      "text": "You'll adapt later",
+      "category": "Life"
+    },
+    {
+      "id": "en_313",
+      "text": "Later is problem",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_314",
+      "text": "Focus on now",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_315",
+      "text": "Now feels heavy",
+      "category": "Life"
+    },
+    {
+      "id": "en_316",
+      "text": "Heavy passes",
+      "category": "Peace"
+    },
+    {
+      "id": "en_317",
+      "text": "Or it doesn't",
+      "category": "Life"
+    },
+    {
+      "id": "en_318",
+      "text": "You're strong enough",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_319",
+      "text": "You're exhausted",
+      "category": "Peace"
+    },
+    {
+      "id": "en_320",
+      "text": "Rest first",
+      "category": "Peace"
+    },
+    {
+      "id": "en_321",
+      "text": "Decide tired",
+      "category": "Decision"
+    },
+    {
+      "id": "en_322",
+      "text": "Tired honesty counts",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_323",
+      "text": "Fresh lies exist",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_324",
+      "text": "Stop asking",
+      "category": "Decision"
+    },
+    {
+      "id": "en_325",
+      "text": "Keep asking",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_326",
+      "text": "One more sign",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_327",
+      "text": "No more signs",
+      "category": "Decision"
+    },
+    {
+      "id": "en_328",
+      "text": "You're seeking permission",
+      "category": "Decision"
+    },
+    {
+      "id": "en_329",
+      "text": "Permission granted",
+      "category": "Decision"
+    },
+    {
+      "id": "en_330",
+      "text": "Permission denied",
+      "category": "Decision"
+    },
+    {
+      "id": "en_331",
+      "text": "Do it scared",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_332",
+      "text": "Don't do it scared",
+      "category": "Decision"
+    },
+    {
+      "id": "en_333",
+      "text": "Courage is quiet",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_334",
+      "text": "Fear is loud",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_335",
+      "text": "Ignore the noise",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_336",
+      "text": "Listen to the noise",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_337",
+      "text": "Noise is signal",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_338",
+      "text": "Signal is weak",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_339",
+      "text": "Accept the flip",
+      "category": "Decision"
+    },
+    {
+      "id": "en_340",
+      "text": "Your reaction matters",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_341",
+      "text": "You hoped for opposite",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_342",
+      "text": "That's your answer",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_343",
+      "text": "This path is lonely",
+      "category": "Life"
+    },
+    {
+      "id": "en_344",
+      "text": "Loneliness teaches",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_345",
+      "text": "Choose company",
+      "category": "Life"
+    },
+    {
+      "id": "en_346",
+      "text": "Choose solitude",
+      "category": "Life"
+    },
+    {
+      "id": "en_347",
+      "text": "Neither fixes it",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_348",
+      "text": "Both help a bit",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_349",
+      "text": "Expect discomfort",
+      "category": "Life"
+    },
+    {
+      "id": "en_350",
+      "text": "Comfort will fade",
+      "category": "Life"
+    },
+    {
+      "id": "en_351",
+      "text": "Growth hurts first",
+      "category": "Life"
+    },
+    {
+      "id": "en_352",
+      "text": "Sometimes growth is lie",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_353",
+      "text": "Protect your peace",
+      "category": "Peace"
+    },
+    {
+      "id": "en_354",
+      "text": "Peace is boring",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_355",
+      "text": "Boredom is safe",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_356",
+      "text": "Safety is shrinking",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_357",
+      "text": "Risk carefully",
+      "category": "Decision"
+    },
+    {
+      "id": "en_358",
+      "text": "Risk recklessly",
+      "category": "Decision"
+    },
+    {
+      "id": "en_359",
+      "text": "Reckless feels alive",
+      "category": "Life"
+    },
+    {
+      "id": "en_360",
+      "text": "Alive feels scary",
+      "category": "Life"
+    },
+    {
+      "id": "en_361",
+      "text": "Scary means unknown",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_362",
+      "text": "Unknown means possible",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_363",
+      "text": "Possibility overwhelms",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_364",
+      "text": "Narrow choices",
+      "category": "Decision"
+    },
+    {
+      "id": "en_365",
+      "text": "Pick fastest option",
+      "category": "Decision"
+    },
+    {
+      "id": "en_366",
+      "text": "Pick slowest option",
+      "category": "Decision"
+    },
+    {
+      "id": "en_367",
+      "text": "Speed hides mistakes",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_368",
+      "text": "Slowness reveals fear",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_369",
+      "text": "Face it",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_370",
+      "text": "Avoid it",
+      "category": "Decision"
+    },
+    {
+      "id": "en_371",
+      "text": "Avoidance buys time",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_372",
+      "text": "Time changes answers",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_373",
+      "text": "Answers change you",
+      "category": "Life"
+    },
+    {
+      "id": "en_374",
+      "text": "You won't recognize yourself",
+      "category": "Life"
+    },
+    {
+      "id": "en_375",
+      "text": "That's fine",
+      "category": "Peace"
+    },
+    {
+      "id": "en_376",
+      "text": "That's terrifying",
+      "category": "Life"
+    },
+    {
+      "id": "en_377",
+      "text": "Still proceed",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_378",
+      "text": "Stop completely",
+      "category": "Decision"
+    },
+    {
+      "id": "en_379",
+      "text": "Reset everything",
+      "category": "Decision"
+    },
+    {
+      "id": "en_380",
+      "text": "Don't burn bridges",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_381",
+      "text": "Burn one bridge",
+      "category": "Decision"
+    },
+    {
+      "id": "en_382",
+      "text": "Bridges trap sometimes",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_383",
+      "text": "Isolation isn't freedom",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_384",
+      "text": "Freedom isn't safety",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_385",
+      "text": "You can't optimize this",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_386",
+      "text": "Stop optimizing",
+      "category": "Decision"
+    },
+    {
+      "id": "en_387",
+      "text": "Choose what hurts less",
+      "category": "Decision"
+    },
+    {
+      "id": "en_388",
+      "text": "Pain is inevitable",
+      "category": "Life"
+    },
+    {
+      "id": "en_389",
+      "text": "Choose meaningful pain",
+      "category": "Decision"
+    },
+    {
+      "id": "en_390",
+      "text": "Meaning is unclear",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_391",
+      "text": "Flip a coin again",
+      "category": "Decision"
+    },
+    {
+      "id": "en_392",
+      "text": "Best of three",
+      "category": "Decision"
+    },
+    {
+      "id": "en_393",
+      "text": "Ignore all this",
+      "category": "Decision"
+    },
+    {
+      "id": "en_394",
+      "text": "Follow first instinct",
+      "category": "Decision"
+    },
+    {
+      "id": "en_395",
+      "text": "First instinct was fear",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_396",
+      "text": "Fear still counts",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_397",
+      "text": "You're not late",
+      "category": "Peace"
+    },
+    {
+      "id": "en_398",
+      "text": "You're already late",
+      "category": "Life"
+    },
+    {
+      "id": "en_399",
+      "text": "Deadlines motivate",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_400",
+      "text": "Deadlines paralyze",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_401",
+      "text": "Break the deadline",
+      "category": "Decision"
+    },
+    {
+      "id": "en_402",
+      "text": "Respect the deadline",
+      "category": "Decision"
+    },
+    {
+      "id": "en_403",
+      "text": "Someone will be upset",
+      "category": "Life"
+    },
+    {
+      "id": "en_404",
+      "text": "Someone will understand",
+      "category": "Life"
+    },
+    {
+      "id": "en_405",
+      "text": "You can't please all",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_406",
+      "text": "Don't try",
+      "category": "Decision"
+    },
+    {
+      "id": "en_407",
+      "text": "Failure is survivable",
+      "category": "Life"
+    },
+    {
+      "id": "en_408",
+      "text": "Success is complicated",
+      "category": "Life"
+    },
+    {
+      "id": "en_409",
+      "text": "Complications ahead",
+      "category": "Life"
+    },
+    {
+      "id": "en_410",
+      "text": "Simplicity is choice",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_411",
+      "text": "Choose simple",
+      "category": "Decision"
+    },
+    {
+      "id": "en_412",
+      "text": "Simple isn't easy",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_413",
+      "text": "Easy isn't right",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_414",
+      "text": "Right isn't clear",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_415",
+      "text": "Clear is temporary",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_416",
+      "text": "This feeling will change",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_417",
+      "text": "Decide before it does",
+      "category": "Decision"
+    },
+    {
+      "id": "en_418",
+      "text": "Decide after it does",
+      "category": "Decision"
+    },
+    {
+      "id": "en_419",
+      "text": "You're looping",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_420",
+      "text": "Stop looping",
+      "category": "Decision"
+    },
+    {
+      "id": "en_421",
+      "text": "Accept the loop",
+      "category": "Peace"
+    },
+    {
+      "id": "en_422",
+      "text": "Humans loop",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_423",
+      "text": "That's normal",
+      "category": "Peace"
+    },
+    {
+      "id": "en_424",
+      "text": "This is messy",
+      "category": "Life"
+    },
+    {
+      "id": "en_425",
+      "text": "Life is messy",
+      "category": "Life"
+    },
+    {
+      "id": "en_426",
+      "text": "You're allowed mistakes",
+      "category": "Peace"
+    },
+    {
+      "id": "en_427",
+      "text": "You'll make them anyway",
+      "category": "Life"
+    },
+    {
+      "id": "en_428",
+      "text": "Make smaller ones",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_429",
+      "text": "Or make one big",
+      "category": "Decision"
+    },
+    {
+      "id": "en_430",
+      "text": "Big changes reset things",
+      "category": "Life"
+    },
+    {
+      "id": "en_431",
+      "text": "Resets cost energy",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_432",
+      "text": "Energy is limited",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_433",
+      "text": "Save energy",
+      "category": "Decision"
+    },
+    {
+      "id": "en_434",
+      "text": "Spend energy",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_435",
+      "text": "Energy returns",
+      "category": "Life"
+    },
+    {
+      "id": "en_436",
+      "text": "Or it won't",
+      "category": "Life"
+    },
+    {
+      "id": "en_437",
+      "text": "Still move",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_438",
+      "text": "Still wait",
+      "category": "Decision"
+    },
+    {
+      "id": "en_439",
+      "text": "Waiting is action",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_440",
+      "text": "Action is risk",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_441",
+      "text": "Risk defines life",
+      "category": "Life"
+    },
+    {
+      "id": "en_442",
+      "text": "Life isn't logical",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_443",
+      "text": "Stop forcing logic",
+      "category": "Decision"
+    },
+    {
+      "id": "en_444",
+      "text": "Feel your way",
+      "category": "Decision"
+    },
+    {
+      "id": "en_445",
+      "text": "Or numb your way",
+      "category": "Decision"
+    },
+    {
+      "id": "en_446",
+      "text": "Numbing is temporary",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_447",
+      "text": "Feelings pass",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_448",
+      "text": "Decisions remain",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_449",
+      "text": "Choose gently",
+      "category": "Decision"
+    },
+    {
+      "id": "en_450",
+      "text": "Choose boldly",
+      "category": "Decision"
+    },
+    {
+      "id": "en_451",
+      "text": "Either is human",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_452",
+      "text": "You're not broken",
+      "category": "Peace"
+    },
+    {
+      "id": "en_453",
+      "text": "You're overwhelmed",
+      "category": "Peace"
+    },
+    {
+      "id": "en_454",
+      "text": "Overwhelm distorts truth",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_455",
+      "text": "Reduce input",
+      "category": "Decision"
+    },
+    {
+      "id": "en_456",
+      "text": "Too many voices",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_457",
+      "text": "Silence helps",
+      "category": "Peace"
+    },
+    {
+      "id": "en_458",
+      "text": "Silence scares",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_459",
+      "text": "Sit anyway",
+      "category": "Peace"
+    },
+    {
+      "id": "en_460",
+      "text": "Breathe once",
+      "category": "Peace"
+    },
+    {
+      "id": "en_461",
+      "text": "Breathe again",
+      "category": "Peace"
+    },
+    {
+      "id": "en_462",
+      "text": "That's enough",
+      "category": "Peace"
+    },
+    {
+      "id": "en_463",
+      "text": "Decide imperfectly",
+      "category": "Decision"
+    },
+    {
+      "id": "en_464",
+      "text": "Imperfect is real",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_465",
+      "text": "Real beats ideal",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_466",
+      "text": "Ideal is fantasy",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_467",
+      "text": "Fantasy comforts",
+      "category": "Life"
+    },
+    {
+      "id": "en_468",
+      "text": "Comfort delays truth",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_469",
+      "text": "Truth hurts briefly",
+      "category": "Life"
+    },
+    {
+      "id": "en_470",
+      "text": "Brief is okay",
+      "category": "Peace"
+    },
+    {
+      "id": "en_471",
+      "text": "You'll survive this",
+      "category": "Life"
+    },
+    {
+      "id": "en_472",
+      "text": "You always do",
+      "category": "Life"
+    },
+    {
+      "id": "en_473",
+      "text": "This time feels different",
+      "category": "Life"
+    },
+    {
+      "id": "en_474",
+      "text": "It always does",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_475",
+      "text": "Choose and walk",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_476",
+      "text": "Stop looking back",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_477",
+      "text": "Look back once",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_478",
+      "text": "Then continue",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_479",
+      "text": "You can change later",
+      "category": "Life"
+    },
+    {
+      "id": "en_480",
+      "text": "Nothing is final",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_481",
+      "text": "Some things are",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_482",
+      "text": "This probably isn't",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_483",
+      "text": "That's relief",
+      "category": "Peace"
+    },
+    {
+      "id": "en_484",
+      "text": "Or disappointment",
+      "category": "Life"
+    },
+    {
+      "id": "en_485",
+      "text": "Notice which",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_486",
+      "text": "That reveals desire",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_487",
+      "text": "Desire isn't command",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_488",
+      "text": "But it matters",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_489",
+      "text": "Act with care",
+      "category": "Decision"
+    },
+    {
+      "id": "en_490",
+      "text": "Care for yourself",
+      "category": "Life"
+    },
+    {
+      "id": "en_491",
+      "text": "Care for others",
+      "category": "Life"
+    },
+    {
+      "id": "en_492",
+      "text": "Balance is hard",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_493",
+      "text": "Hard is normal",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_494",
+      "text": "Normal is boring",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_495",
+      "text": "Boring is stable",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_496",
+      "text": "Stability heals",
+      "category": "Life"
+    },
+    {
+      "id": "en_497",
+      "text": "Healing takes time",
+      "category": "Life"
+    },
+    {
+      "id": "en_498",
+      "text": "Time will pass",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_499",
+      "text": "Or let it pass",
+      "category": "Decision"
+    },
+    {
+      "id": "en_500",
+      "text": "Both valid",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_501",
+      "text": "No one knows better",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_502",
+      "text": "Not even you",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_503",
+      "text": "Especially you",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_504",
+      "text": "That's human",
+      "category": "Life"
+    },
+    {
+      "id": "en_505",
+      "text": "Accept the randomness",
+      "category": "Peace"
+    },
+    {
+      "id": "en_506",
+      "text": "The cosmos flipped",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_507",
+      "text": "This is the side",
+      "category": "Spiritual"
+    },
+    {
+      "id": "en_508",
+      "text": "Step onto it",
+      "category": "Motivation"
+    },
+    {
+      "id": "en_509",
+      "text": "Or don't",
+      "category": "Decision"
+    },
+    {
+      "id": "en_510",
+      "text": "Either way",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_511",
+      "text": "Life continues",
+      "category": "Life"
+    },
+    {
+      "id": "en_512",
+      "text": "You'll adjust",
+      "category": "Life"
+    },
+    {
+      "id": "en_513",
+      "text": "Humans always do",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_514",
+      "text": "This answer is enough",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_515",
+      "text": "Stop reading now",
+      "category": "Decision"
+    },
+    {
+      "id": "en_516",
+      "text": "Seriously",
+      "category": "Decision"
+    },
+    {
+      "id": "en_517",
+      "text": "Don't scroll",
+      "category": "Decision"
+    },
+    {
+      "id": "en_518",
+      "text": "You got it",
+      "category": "Wisdom"
+    },
+    {
+      "id": "en_519",
+      "text": "Trust that",
+      "category": "Wisdom"
+    }
+  ]
+}
